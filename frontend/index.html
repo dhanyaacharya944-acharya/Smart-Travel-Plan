@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Travel Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌍 Smart Travel Planner</h1>
+        <h2>Explore the World with Us!</h2>
+        <p>Plan your dream trip easily.</p>
+    </header>
+
+
+    <!-- TRAVEL FORM -->
+    <section class="travel-form">
+
+        <h2>✈️ Plan Your Trip</h2>
+
+        <label>Choose Destination:</label>
+        <input type="text" id="destination"
+               placeholder="Enter destination">
+
+        <label>Travel Date:</label>
+        <input type="date" id="travelDate">
+
+        <label>Number of Travellers:</label>
+        <input type="number" id="travellers"
+               placeholder="Enter number of people" min="1">
+
+        <label>Your Budget (₹):</label>
+        <input type="number" id="budget"
+               placeholder="Enter your budget" min="1">
+
+        <button onclick="planTrip()">Plan My Trip</button>
+
+        <div id="result"></div>
+
+    </section>
+
+
+    <!-- POPULAR DESTINATIONS -->
+    <section class="destinations">
+
+        <h2>🌎 Popular Destinations</h2>
+        <p>Choose your favourite destination.</p>
+
+        <div class="destination-container">
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1590050752117-23a9d7fc6c9f?w=600"
+                     alt="Mysore">
+
+                <h3>Mysore</h3>
+                <p>Explore beautiful palaces and heritage.</p>
+                <h4>Estimated Budget: ₹5,000</h4>
+
+                <button onclick="selectDestination('Mysore', 5000)">
+                    Select Destination
+                </button>
+
+            </div>
+
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600"
+                     alt="Goa">
+
+                <h3>Goa</h3>
+                <p>Enjoy beaches and beautiful sunsets.</p>
+                <h4>Estimated Budget: ₹8,000</h4>
+
+                <button onclick="selectDestination('Goa', 8000)">
+                    Select Destination
+                </button>
+
+            </div>
+
+
+            <div class="destination-card">
+
+                <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?w=600"
+                     alt="Ooty">
+
+                <h3>Ooty</h3>
+                <p>Enjoy green hills and cool weather.</p>
+                <h4>Estimated Budget: ₹6,000</h4>
+
+                <button onclick="selectDestination('Ooty', 6000)">
+                    Select Destination
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ITINERARY -->
+    <section class="itinerary">
+
+        <h2>🗓️ Generate Your Travel Itinerary</h2>
+
+        <label>Enter Number of Days:</label>
+
+        <input type="number" id="days"
+               placeholder="Example: 3" min="1" max="7">
+
+        <button onclick="generateItinerary()">
+            Generate Itinerary
+        </button>
+
+        <div id="itineraryResult"></div>
+
+    </section>
+
+
+    <!-- BUDGET CALCULATOR -->
+    <section class="budget-section">
+
+        <h2>💰 Travel Budget Calculator</h2>
+
+        <p>Calculate your estimated travel expenses.</p>
+
+        <button onclick="calculateBudget()">
+            Calculate My Budget
+        </button>
+
+        <div id="budgetResult"></div>
+
+    </section>
+
+
+    <!-- SAVED TRAVEL PLANS -->
+    <section class="saved-plans">
+
+        <h2>📋 My Saved Travel Plans</h2>
+
+        <button onclick="viewSavedPlans()">
+            View My Trips
+        </button>
+
+        <div id="savedPlansResult"></div>
+
+    </section>
+
+
+    <footer>
+        <p>© 2026 Smart Travel Planner | Plan Your Journey Smartly</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

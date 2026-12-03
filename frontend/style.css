@@ -1,0 +1,157 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef5f9;
+    color: #263746;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #063b5c, #087e9c);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+header h2 {
+    margin: 10px;
+}
+
+section {
+    background: white;
+    padding: 30px;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 1100px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #087e9c;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.travel-form {
+    max-width: 550px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #b7c7d1;
+    border-radius: 6px;
+}
+
+button {
+    background: #087e9c;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #063b5c;
+}
+
+.destination-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.destination-card {
+    background: #f4f9fc;
+    width: 280px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.destination-card h3 {
+    color: #087e9c;
+    margin: 10px;
+}
+
+.itinerary,
+.budget-section,
+.saved-plans {
+    text-align: center;
+}
+
+#result,
+#itineraryResult,
+#budgetResult,
+#savedPlansResult {
+    margin-top: 20px;
+    text-align: left;
+}
+
+#savedPlansResult > div {
+    background: #f1f5f9;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+
+#savedPlansResult button {
+    background: #c0392b;
+}
+
+#savedPlansResult button:hover {
+    background: #922b21;
+}
+
+footer {
+    background: #063b5c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    section {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .destination-card {
+        width: 100%;
+    }
+}
